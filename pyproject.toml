@@ -1,0 +1,13 @@
+[project]
+name = "todo-list-django"
+version = "1.0.0"
+description = "Простое TODO-приложение на Django"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
